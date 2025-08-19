@@ -1,0 +1,189 @@
+<!DOCTYPE html><html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>خواب عمیق | Sleep Better</title>
+  <style>
+    :root{
+      --bg:#0b1020;
+      --bg2:#111834;
+      --ink:#e9f1ff;
+      --muted:#b9c3d7;
+      --accent:#7cc4ff;
+      --accent2:#ffd36e;
+      --card:#121a3a;
+      --line:#233053;
+    }
+    *{box-sizing:border-box}
+    html,body{height:100%}
+    body{
+      margin:0; font-family:IRANSans, Vazirmatn, system-ui, -apple-system, Segoe UI, Roboto;
+      color:var(--ink);
+      background:
+        radial-gradient(60vmax 60vmax at 10% -10%, #15204b 0 60%, transparent 61%),
+        radial-gradient(40vmax 40vmax at 90% 10%, #16224f 0 60%, transparent 61%),
+        linear-gradient(180deg, var(--bg) 0%, var(--bg2) 100%);
+    }
+    a{color:inherit}/* Utilities */
+.container{max-width:1100px; margin:auto; padding:0 24px}
+.btn{display:inline-block; padding:12px 18px; border-radius:10px; background:var(--accent); color:#081325; font-weight:700; text-decoration:none}
+.btn:focus{outline:3px solid rgba(124,196,255,.4)}
+.tag{background:#0c1a33; border:1px solid var(--line); padding:6px 10px; border-radius:999px; color:var(--muted); font-size:14px}
+.card{background:var(--card); border:1px solid var(--line); border-radius:16px; box-shadow:0 10px 30px rgba(0,0,0,.25)}
+
+/* Header */
+header.site-header{
+  position:sticky; top:0; z-index:50; backdrop-filter: blur(6px);
+  background:rgba(11,16,32,.65); border-bottom:1px solid var(--line);
+}
+.nav{display:flex; align-items:center; justify-content:space-between; gap:16px; height:64px}
+.brand{font-weight:900; letter-spacing:.5px}
+.brand .moon{color:var(--accent2)}
+.nav a{color:var(--muted); text-decoration:none; padding:8px 10px; border-radius:8px}
+.nav a:hover{background:#0e1633; color:var(--ink)}
+
+/* Hero */
+.hero{padding:72px 0 40px}
+.hero-grid{display:grid; grid-template-columns:1.2fr .8fr; gap:24px; align-items:center}
+h1{font-size:clamp(28px,4vw,44px); margin:0 0 10px}
+.lead{color:var(--muted); font-size:18px; line-height:1.9}
+.pill{display:flex; gap:8px; align-items:center; margin:14px 0}
+
+figure.hero-figure{margin:0; overflow:hidden}
+.starfield{
+  height:340px; border-radius:18px; border:1px solid var(--line);
+  background:
+    radial-gradient(2px 2px at 20% 30%, #fff 0 40%, transparent 41%),
+    radial-gradient(1.5px 1.5px at 60% 20%, #b6d7ff 0 40%, transparent 41%),
+    radial-gradient(1.7px 1.7px at 80% 70%, #fff 0 40%, transparent 41%),
+    radial-gradient(1.2px 1.2px at 35% 75%, #dff 0 40%, transparent 41%),
+    linear-gradient(160deg, #0f1a3a, #0c1530);
+  display:grid; place-items:center;
+}
+.clock{font-variant-numeric:tabular-nums; font-size:42px; letter-spacing:2px; color:var(--accent)}
+figcaption{color:var(--muted); text-align:center; margin-top:8px}
+
+/* Main sections */
+main{padding:34px 0 70px}
+.layout{display:grid; grid-template-columns:1fr .65fr; gap:24px}
+
+section.block{padding:20px}
+section.block h2{margin:0 0 16px; font-size:24px}
+section.block p{color:var(--muted); line-height:1.9}
+
+aside.sidebar{display:grid; gap:18px}
+.tip{padding:18px}
+.tip h3{margin:0 0 8px; font-size:18px}
+
+details.faq{padding:16px 18px}
+details.faq + details.faq{margin-top:10px}
+summary{cursor:pointer; outline:none}
+summary .q{font-weight:700}
+
+/* Footer */
+footer{border-top:1px solid var(--line); color:var(--muted)}
+.footer-inner{display:flex; justify-content:space-between; gap:12px; padding:22px 0}
+
+/* Responsive */
+@media (max-width:900px){
+  .hero-grid{grid-template-columns:1fr}
+  .layout{grid-template-columns:1fr}
+}
+
+  </style>
+</head>
+<body>  <header class="site-header">
+    <nav class="container nav" aria-label="هدایت اصلی">
+      <div class="brand">خواب عمیق <span class="moon">☾</span></div>
+      <div>
+        <a href="#benefits">فواید</a>
+        <a href="#routine">روتین شب</a>
+        <a href="#faq">سوالات</a>
+      </div>
+    </nav>
+  </header>  <main class="container">
+    <section class="hero">
+      <div class="hero-grid">
+        <article>
+          <div class="pill">
+            <span class="tag">#بهداشت_خواب</span>
+            <span class="tag">#تمرکز</span>
+            <span class="tag">#انرژی</span>
+          </div>
+          <h1>هر شب <mark>به‌موقع</mark> بخواب؛ صبح‌ها شارژ بیدار شو.</h1>
+          <p class="lead">با یک روتین سادهٔ ۳۰ دقیقه‌ای و چند عادت کوچک، کیفیت خوابت رو چند برابر کن. این صفحه فقط با <strong>HTML + CSS</strong> ساخته شده و از تمام تگ‌های معنایی به‌درستی استفاده می‌کند.</p>
+          <p class="lead">ساعت خواب پیشنهادی امشب: <time datetime="22:30">۲۲:۳۰</time></p>
+          <p><a class="btn" href="#routine">شروع روتین شب</a></p>
+        </article>
+        <figure class="hero-figure">
+          <div class="starfield card" role="img" aria-label="آسمان شب با ستاره‌ها">
+            <div class="clock" aria-hidden="true">22:30</div>
+          </div>
+          <figcaption>هدف: خواب بین <time datetime="22:00">۱۰ شب</time> تا <time datetime="23:00">۱۱ شب</time></figcaption>
+        </figure>
+      </div>
+    </section><div class="layout">
+  <section id="benefits" class="block card" aria-labelledby="benefits-title">
+    <h2 id="benefits-title">فواید خواب درست</h2>
+    <p>بهبود حافظه و تمرکز، ریکاوری عضلات، تنظیم هورمون‌ها و کاهش اشتهایِ احساسی. خواب ناکافی یعنی افت عملکرد و پرخوری. بهانه ممنوع—بدنت به خواب باکیفیت نیاز دارد.</p>
+    <section class="block" aria-label="سه اصل طلایی">
+      <h3>۳ اصل طلایی</h3>
+      <ul>
+        <li>ساعت خواب ثابت—even آخر هفته.</li>
+        <li>نور آبی کمتر بعد از غروب.</li>
+        <li>کافئین: نه بعد از <time datetime="15:00">۱۵:۰۰</time>.</li>
+      </ul>
+    </section>
+  </section>
+
+  <aside class="sidebar" aria-label="نکته‌های سریع">
+    <div class="tip card">
+      <h3>دمای اتاق</h3>
+      <p>۱۸–۲۰°C ایده‌آل. اتاق سردتر → خواب عمیق‌تر.</p>
+    </div>
+    <div class="tip card">
+      <h3>نور</h3>
+      <p>پرده ضخیم یا چشم‌بند. ۳۰ دقیقه قبل خواب نورِ صفحه را کم کن.</p>
+    </div>
+    <div class="tip card">
+      <h3>خوراک</h3>
+      <p>شام سبک؛ پروتئین متوسط؛ فاصلهٔ ۲–۳ ساعت تا خواب.</p>
+    </div>
+  </aside>
+</div>
+
+<section id="routine" class="block card" aria-labelledby="routine-title">
+  <h2 id="routine-title">روتین ۳۰ دقیقه‌ای قبل خواب</h2>
+  <ol>
+    <li>گوشی بیرون از اتاق. اعلان‌ها خاموش.</li>
+    <li>دوش آب ولرم یا شستن صورت + دندان.</li>
+    <li>۵ دقیقه کشش سبک گردن/کمر.</li>
+    <li>دفترچه: سه خط شکرگزاری یا مرور فردا.</li>
+    <li>نور بسیار کم، سقفی خاموش؛ فقط چراغ خواب.</li>
+    <li>موسیقی white noise یا نفس ۴-۷-۸ سه دور.</li>
+  </ol>
+</section>
+
+<section id="faq" class="block" aria-label="سوالات متداول">
+  <h2>سوالات متداول</h2>
+  <details class="faq card">
+    <summary><span class="q">اگر دیر خوابیدم چه کنم؟</span></summary>
+    <p>صبح همان ساعت همیشگی بیدار شو. چرت روز بعد حداکثر ۲۰ دقیقه، قبل از عصر. نظم مهم‌تر از خوابیدن اضافه است.</p>
+  </details>
+  <details class="faq card">
+    <summary><span class="q">ملاتونین مصرف کنم؟</span></summary>
+    <p>برای استفاده گاه‌به‌گاه و کوتاه‌مدت اوکی؛ دوز کم (۰.۵–۱mg). وابسته نشو. اول عادات را اصلاح کن.</p>
+  </details>
+  <details class="faq card">
+    <summary><span class="q">ورزش شب چی؟</span></summary>
+    <p>قدرتی سبک اوکی است؛ تمرین شدید قلبی نزدیک خواب ممکن است ضربان را بالا نگه دارد. ۳ ساعت فاصله بگذار.</p>
+  </details>
+</section>
+
+  </main>  <footer>
+    <div class="container footer-inner">
+      <small>© ۲۰۲۵ خواب عمیق</small>
+      <small>ساخته‌شده با <code>HTML</code> + <code>CSS</code> و تگ‌های معنایی: <code>header</code>, <code>nav</code>, <code>main</code>, <code>section</code>, <code>article</code>, <code>aside</code>, <code>figure</code>, <code>figcaption</code>, <code>details</code>, <code>summary</code>, <code>time</code>, <code>footer</code>, <code>mark</code>.</small>
+    </div>
+  </footer></body>
+</html>
